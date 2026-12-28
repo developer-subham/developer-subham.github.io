@@ -1,899 +1,452 @@
-<!--Author: W3layouts
-Author URL: http://w3layouts.com
-License: Creative Commons Attribution 3.0 Unported
-License URL: http://creativecommons.org/licenses/by/3.0/
--->
-
 <!DOCTYPE html>
-<html lang="zxx">
-
+<html lang="en">
 <head>
-    <title>Subham Behera</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta charset="utf-8" /> 
-    <link rel="icon" type="image/png" href="images/icon.png">
-    <meta name="keywords" content="Fusion Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template, 
-	SmartPhone Compatible web template, free WebDesigns for Nokia, Samsung, LG, Sony Ericsson, Motorola web design" />
-    <script>
-        addEventListener("load", function () {
-            setTimeout(hideURLbar, 0);
-        }, false);
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subham Behera</title>
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="icon" href="images/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{height:100vh;overflow:hidden;background:radial-gradient(circle at 50% 30%,#3d5a63,#152229 75%);font-family:system-ui,sans-serif;color:#1d232b}
+h1{position:fixed;top:18px;width:100%;text-align:center;color:#f3efe4;font:600 clamp(24px,4vw,40px) Newsreader,serif}
+h1 small{display:block;font:14px system-ui;opacity:.75}
+button{font:inherit;cursor:pointer;border:0}
+button:focus-visible,a:focus-visible{outline:3px solid #ffbd4a;outline-offset:2px}
 
-        function hideURLbar() {
-            window.scrollTo(0, 1);
-        }
-    </script>
-    <!-- Custom Theme files -->
-    <link href="css/bootstrap.min.css" type="text/css" rel="stylesheet" media="all">
-    <link href="css/style.css" type="text/css" rel="stylesheet" media="all">
-    <!-- timeline -->
-    <link href="css/timeline.css" type="text/css" rel="stylesheet" media="all">
-    <!-- font-awesome icons -->
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-    <!-- //Custom Theme files -->
-    <!-- online-fonts -->
-    <link href="//fonts.googleapis.com/css?family=Dosis:200,300,400,500,600,700,800" rel="stylesheet">
+/* 3D scene */
+#stage{position:fixed;left:50%;top:54%;width:1000px;height:600px;margin:-300px 0 0 -500px;perspective:1500px}
+.p3,#desk,#desk div{transform-style:preserve-3d}
+#desk{position:absolute;width:1000px;height:600px;transform:rotateX(52deg);border-radius:14px;
+ background:repeating-linear-gradient(93deg,#0000 0 38px,#0000001c 38px 40px),linear-gradient(#8a5a36,#a8714a);box-shadow:0 26px 0 #52321d,0 70px 60px #0008}
+#desk>div{position:absolute}
+.hit{cursor:pointer}
+#laptop{left:440px;top:170px;width:440px;height:290px}
+#base{position:absolute;inset:0;transform:translateZ(12px);border-radius:16px;background:linear-gradient(#d9dbde,#b9bcc1);box-shadow:0 0 0 1px #8d9095}
+#edge{position:absolute;left:8px;right:8px;bottom:0;height:12px;transform-origin:bottom;transform:rotateX(-90deg);background:#8d9096}
+#keys{position:absolute;left:28px;right:28px;top:22px;height:145px;padding:6px;border-radius:8px;background:#a9acb2;display:grid;grid-template-columns:repeat(13,1fr);gap:4px}
+#keys i{background:#17181b;border-radius:3px}
+#pad{position:absolute;left:140px;bottom:14px;width:160px;height:90px;border-radius:8px;border:1px solid #92959b;background:#c6c9cd}
+#lid{position:absolute;inset:0;transform-origin:50% 0;transform:translateZ(16px);transition:transform 1.3s cubic-bezier(.3,.1,.2,1)}
+.open #lid{transform:translateZ(16px) rotateX(102deg)}
+.face{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden}
+#cover{background:linear-gradient(135deg,#e4e6e9,#a9adb3)}
+#screen{transform:rotateX(180deg) translateZ(2px);background:#050506;padding:11px 11px 18px}
+#mini{height:100%;border-radius:6px;background:linear-gradient(#dee1e6 0 26px,#fff 26px 52px,#eef2f5 52px);display:flex;gap:5px;padding:8px;align-items:flex-start}
+#mini b{width:70px;height:18px;background:#fff;border-radius:7px 7px 0 0}
+#mini b+b{background:#c7cbd2}
+#notch{position:absolute;top:11px;left:185px;width:70px;height:11px;background:#050506;border-radius:0 0 7px 7px}
+
+#case{left:90px;top:185px;width:270px;height:270px}
+#cbase{position:absolute;inset:0;transform:translateZ(22px);background:#5b2f1c;border:10px solid #7a4128;border-radius:14px}
+#cedge{position:absolute;left:8px;right:8px;bottom:0;height:22px;transform-origin:bottom;transform:rotateX(-90deg);background:#4a2416}
+.sh{position:absolute;inset:14px 20px;background:#e9e4d8;transform:translateZ(2px) rotate(-4deg)}
+.sh.b{background:#fffdf7;transform:translateZ(5px) rotate(3deg);padding:22px;font:600 30px Newsreader,serif}
+#clid{position:absolute;inset:0;transform-origin:50% 0;transform:translateZ(30px);transition:transform .9s}
+#case.open #clid{transform:translateZ(30px) rotateX(108deg)}
+#cout{background:linear-gradient(135deg,#8c4b2e,#66341f);color:#f0d9a8;font:600 28px Newsreader,serif;display:flex;align-items:center;justify-content:center;border:6px double #c99a55}
+#cout i{position:absolute;bottom:12px;width:90px;height:20px;border:7px solid #2c160d;border-radius:12px}
+#cin{transform:rotateX(180deg) translateZ(2px);background:#a8714a;border:12px solid #7a4128}
+#mug{left:370px;top:90px;width:70px;height:70px;border-radius:50%;background:radial-gradient(#3a1f10 55%,#f1ede4 58%);transform:translateZ(45px);box-shadow:0 20px 0 -2px #c9c4b8,0 45px 18px #0006}
+
+#phone{left:898px;top:215px;width:92px;height:190px;border-radius:18px;background:#111;padding:7px;transform:translateZ(10px) rotate(6deg);box-shadow:0 0 0 2px #777,4px 8px 10px #0007}
+#phone>div{height:100%;border-radius:12px;background:linear-gradient(160deg,#355c7d,#c06c84);display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:14px 11px;align-content:start}
+#phone i{height:28px;border-radius:7px;color:#fff;font-size:17px;display:flex;align-items:center;justify-content:center}
+#mobile>div{width:min(360px,100%);height:min(700px,100%)}
+#handset{flex:1;overflow:auto;border:10px solid #0b0b0d;border-radius:44px;background:linear-gradient(160deg,#355c7d,#c06c84);color:#fff;text-align:center;padding:36px 16px}
+#apps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 8px;margin:34px 0}
+#apps a{color:#fff;text-decoration:none;font-size:13px}
+#apps i{width:64px;height:64px;margin:0 auto 7px;border-radius:16px;font-size:32px;display:flex;align-items:center;justify-content:center}
+.book canvas{display:block;width:100%;max-width:760px;height:auto;margin:14px auto;box-shadow:0 2px 12px #0004}
+
+/* overlays */
+.over{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:3vmin;background:#0b1216cc;opacity:0;visibility:hidden;transition:.35s}
+.over.show{opacity:1;visibility:visible}
+.over>div{width:min(1050px,100%);height:min(720px,100%);display:flex;flex-direction:column;transform:scale(.7);transition:.35s}
+.over.show>div{transform:none}
+.x{width:14px;height:14px;border-radius:50%;background:#ff5f57}
+#browser{padding:1.5vmin;transition:.7s}
+#browser>#mac{width:min(1200px,100%);height:min(780px,100%);transition:transform .7s,opacity .3s;transform:none}
+#display{position:relative;flex:1;min-height:0;background:#050506;border-radius:18px 18px 0 0;padding:22px 12px 14px;box-shadow:0 0 0 2px #9a9da3}
+#display::before{content:"";position:absolute;top:0;left:50%;width:120px;height:18px;margin-left:-60px;background:#000;border-radius:0 0 10px 10px}
+#win{height:100%;display:flex;flex-direction:column;background:#fff;border-radius:6px;overflow:hidden}
+#deck{flex:none;height:20px;margin:0 -1%;background:linear-gradient(#e1e3e6,#989ca2);border-radius:0 0 18px 18px}
+#page iframe{width:100%;height:100%;min-height:360px;border:0}
+#page .shot{margin-top:18px}
+.grid button{padding:18px;text-align:left;background:none;border:1px solid #dde1e6;border-radius:10px}
+.grid button:hover{background:#f1f6ff}
+.back{background:#f1f3f4;border-radius:20px;padding:6px 14px;margin-bottom:12px}
+.reader{height:100%;display:flex;flex-direction:column;align-items:flex-start}
+.reader iframe{flex:1}
+.edu{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:20px 0}
+.edu img{width:170px;height:115px;object-fit:contain;background:#eee8da}
+.me{float:right;width:190px;margin:0 0 12px 18px;background:#f4d9d2;border:8px solid #fff;box-shadow:0 3px 12px #0004;transform:rotate(3deg)}
+#tabs{display:flex;align-items:flex-end;gap:2px;background:#dee1e6;padding:9px 12px 0;overflow-x:auto;flex:none}
+#tabs .lights{display:flex;gap:8px;align-self:center;margin:0 12px 6px 0}
+#tabs .lights i{width:14px;height:14px;border-radius:50%;background:#febc2e}
+#tabs .lights i:last-child{background:#28c840}
+.tab{background:none;padding:9px 14px;border-radius:10px 10px 0 0;font-size:13px;white-space:nowrap}
+.tab[aria-selected=true]{background:#fff}
+#url{margin:8px 12px;padding:7px 16px;background:#f1f3f4;border-radius:20px;font-size:14px;flex:none}
+#page{flex:1;overflow:auto;padding:26px}
+#page h2,.sheet h2{font:600 32px Newsreader,serif;margin-bottom:8px}
+#page img{display:block;max-width:100%;margin:18px 0;border-radius:8px;box-shadow:0 3px 18px #0003}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:18px}
+.go{display:inline-block;margin-top:12px;color:#1a5fd0}
+
+#papers>div{width:min(620px,100%)}
+#ptabs{display:flex;gap:4px;flex-wrap:wrap}
+#ptabs button{padding:8px 14px;border-radius:8px 8px 0 0;background:#d9b269}
+#ptabs button[aria-selected=true]{background:#fffdf7}
+.sheet{flex:1;overflow:auto;background:#fffdf7;padding:40px clamp(20px,6vw,56px);font:19px/1.65 Newsreader,serif;box-shadow:8px 8px 0 #e9e4d8}
+.sheet p{margin:10px 0}
+.close{align-self:flex-end;margin:0 0 8px;padding:6px 14px;border-radius:20px;background:#fff}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* blue aluminium laptop */
+#base{background:linear-gradient(#5d6884,#465170);box-shadow:0 0 0 1px #343d58}
+#edge{background:#343d58}
+#keys{background:#3b455f}
+#pad{background:#525d79;border-color:#3b455f}
+#cover{background:linear-gradient(#6b7690,#3f4964);box-shadow:inset 0 0 0 2px #7d88a4}
+#deck{background:linear-gradient(#6b7690,#343d58)}
+#display{box-shadow:0 0 0 3px #4a5573}
+#mini{display:block;padding:0;overflow:hidden;background:#fff;position:relative;pointer-events:none}
+
+/* phone */
+#appview[hidden]{display:none}
+#mine button{background:none;color:#fff;font-size:12px;width:84px;text-shadow:0 1px 3px #000}
+#mine .fa{display:flex;margin:0 auto 4px;width:48px;height:48px;border-radius:12px;align-items:center;justify-content:center;font-size:24px;background:#3f7fd0;text-shadow:none}
+#handset{display:flex;flex-direction:column;overflow:hidden;padding:0;user-select:none;text-align:center}
+#status{display:flex;justify-content:space-between;padding:10px 24px;font-size:13px}
+#view{position:relative;flex:1;min-height:0}
+#pages{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.pg{flex:0 0 100%;overflow-y:auto;scroll-snap-align:start;padding:10px 14px;scrollbar-width:none}
+.widget{padding:18px;border-radius:22px;background:#0004}
+.widget time{display:block;font-size:44px}
+#apps{margin:22px 0}
+#mine{display:flex;justify-content:space-around;margin:10px 0 24px}
+#appview{position:absolute;inset:0;background:#fff;color:#1d232b;display:flex;flex-direction:column}
+#appview h3{padding:12px;border-bottom:1px solid #ddd}
+#appbody{flex:1;overflow-y:auto;padding:16px;text-align:left;line-height:1.6}
+#appbody img{display:block;width:100%;border-radius:14px;margin-bottom:12px;background:#f4d9d2}
+#appbody a{display:block;padding:14px 0;border-bottom:1px solid #eee;color:#1a5fd0}
+#dots{display:flex;justify-content:center;gap:7px;padding:8px}
+#dots i{width:7px;height:7px;border-radius:50%;background:#fff6}
+#dots i.on{background:#fff}
+#homebar{align-self:center;width:130px;height:6px;border-radius:4px;background:#fff;margin:4px 0 10px;box-shadow:0 0 0 1px #0004}
+</style>
 </head>
+<body>
+<h1>Subham Behera<small>Click the laptop for my work, the case to read about me, or the phone to reach me.</small></h1>
 
-<body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
-    <!-- header -->
-    <nav class="navbar fixed-top navbar-expand-lg navbar-light navbar-fixed-top">
-        <div class="container">
-            <h1 class="wthree-logo">
-                <a href="index.html" id="logoLink"></a>
-            </h1>
-            <div class="nav-item  position-relative">
-                <a href="#menu" id="toggle">
-                    <span></span>
-                </a>
-                <div id="menu">
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="#tl" class="scroll">About</a></li>
-                        <li><a href="#blogs" class="scroll">Blogs</a></li>
-                        <li><a href="#tl" class="scroll">Timeline</a></li>
-                        <li><a href="#portfolio" class="scroll">Portfolio</a></li>
-                        <li><a href="#testi" class="scroll">Testimonials</a></li>
-                        <li><a href="#contact" class="scroll">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </nav>
-    <!-- //header -->
-    <!-- banner -->
-    <div id="home" class="banner-w3pvt  d-flex justify-content-center align-items-center clip-wthree">
-        <div class="container">
-            <div class="row">
-                <div class="offset-lg-6"></div>
-                <img src="images/subham.png" alt="" class="img-fluid" style="height: 90%; width: 30%;" />
-                <div class="col-lg-6 bnr-txt-w3pvt  d-sm-flex justify-content-center align-items-center">
-                    <div class="bnr-w3pvt-txt">
-                        <h4>Hi,I'm</h4>
-                        <h2>Subham Behera</h2>
-                        <h3>an interactive web developer with passion of creativity</h3>
-                        <a href="#about" class="scroll bnr-btn">read more</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+<main id="stage">
+ <div id="desk">
+  <div id="case" class="hit" tabindex="0" role="button" aria-label="Open document case">
+   <div id="cbase"><div class="sh a"></div><div class="sh b">About me</div></div>
+   <div id="cedge"></div>
+   <div id="clid"><div class="face" id="cout">Documents<i></i></div><div class="face" id="cin"></div></div>
+  </div>
+  <div id="phone" class="hit" tabindex="0" role="button" aria-label="Open phone"><div><i class="fa fa-instagram" style="background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)" aria-hidden="true"></i><i class="fa fa-whatsapp" style="background:#25d366" aria-hidden="true"></i><i class="fa fa-youtube-play" style="background:#f00" aria-hidden="true"></i><i class="fa fa-twitter" style="background:#1d9bf0" aria-hidden="true"></i><i class="fa fa-github" style="background:#24292f" aria-hidden="true"></i><i class="fa fa-linkedin" style="background:#0a66c2" aria-hidden="true"></i><i class="fa fa-medium" style="background:#000" aria-hidden="true"></i><i class="fa fa-envelope" style="background:#d93025" aria-hidden="true"></i></div></div>
+  <div id="mug"></div>
+  <div id="laptop" class="hit" tabindex="0" role="button" aria-label="Open laptop">
+   <div id="base"><div id="keys"></div><div id="pad"></div></div>
+   <div id="edge"></div>
+   <div id="lid" class="p3">
+    <div class="face" id="cover"></div>
+    <div class="face" id="screen"><div id="mini"></div><div id="notch"></div></div>
+   </div>
+  </div>
+ </div>
+</main>
+
+<section class="over" id="browser" role="dialog" aria-label="Projects on the laptop">
+ <div id="mac">
+  <div id="display">
+   <div id="win">
+    <div id="tabs"><span class="lights"><button class="x" aria-label="Back to desk"></button><i></i><i></i></span></div>
+    <div id="url"></div>
+    <div id="page"></div>
     </div>
-    <!-- //banner -->
-    <!-- about -->
-    <section class="about-w3layouts sec-space" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="title-sec-w3layouts_pvt">
-                        <span class="title-icon-wthree fa fa-hashtag" aria-hidden="true"></span>
-                        <h4 class="w3layouts_pvt-head">about me</h4>
-                    </div>
-                    <div class="ab-pvtw3 my-4">
-                        <!-- Short About Me -->
-                        <p class="my-3">
-                                I’m a NEET aspirant with a strong interest in technology, UI design,
-                                and web development. While preparing for my medical journey, I’ve also
-                                been exploring the world of technology and building websites and
-                                applications from scratch.
-                        </p>
+  </div>
+  <div id="deck"></div>
+ </div>
+</section>
 
-                        <!-- Full About Me - Hidden initially -->
-                        <div id="fullAbout" style="display: none;">
-                            <p class="my-3">
-                                I enjoy turning ideas into clean, user-friendly digital experiences
-                                and continuously improving my skills in UI design, frontend development,
-                                and modern web technologies. For me, coding is not just a skill—it’s a
-                                way to create, experiment, and bring ideas to life.
-                            </p>
-
-                            <p class="my-3">
-                                Currently, I’m focused on my NEET preparation while continuing to learn,
-                                build projects, and grow as a developer. My goal is to combine my passion
-                                for medicine and technology to create meaningful solutions in the future.
-                            </p>
-                        </div>
-
-                        <!-- Read More Button -->
-                        <button type="button"
-                                id="aboutReadMore"
-                                class="btn-w3layouts_pvt"
-                                style="border: none; background: transparent; padding: 0;">
-                            Read more
-                            <span class="fa fa-long-arrow-right" aria-hidden="true"></span>
-                        </button>
-                    </div>
-
-                </div>
-                <div class="col-lg-3 col-md-6  mt-md-4 w3pvt-ab text-center position-relative">
-                    <div class="ab-border"><span class="fa fa-arrow-circle-right" aria-hidden="true"></span></div>
-                    <div class="clip-each clip-border d-flex justify-content-center align-items-center">
-                        <img src="images/s5.png" alt="" class="img-fluid rounded-circle">
-                    </div>
-                    <h4 class="feed-title my-3">positive solutions</h4>
-                    <p> Using software websites can streamline processes, increase efficiency, and empower users with intuitive interfaces for seamless navigation and productivity gains.</p>
-                    <a href="#tl" class="btn-w3layouts_pvt scroll">Read more<span class="fa fa-long-arrow-right"
-                            aria-hidden="true"></span></a>
-                </div>
-                <div class="col-lg-3 col-md-6 mt-4 w3pvt-ab text-center">
-                    <div class="clip-each clip-border d-flex justify-content-center align-items-center">
-                        <img src="images/s6.png" alt="" class="img-fluid rounded-circle">
-                    </div>
-                    <h4 class="feed-title my-3">satisfied customers</h4>
-                    <p>Satisfied customers praise software websites for their user-friendly interfaces, robust features, and reliable performance, leading to enhanced productivity and seamless user experiences.</p>
-                    <a href="#tl" class="btn-w3layouts_pvt scroll">Read more<span class="fa fa-long-arrow-right"
-                            aria-hidden="true"></span></a>
-                </div>
-            </div>
-            <div class="row ab-grid-bottom">
-                <div class="col-lg-3 col-md-6 my-lg-4 w3pvt-ab text-center  position-relative">
-                    <div class="ab-border"><span class="fa fa-arrow-circle-right" aria-hidden="true"></span></div>
-                    <div class="clip-each clip-border d-flex justify-content-center align-items-center">
-                        <img src="images/s1.png" alt="" class="img-fluid rounded-circle">
-                    </div>
-                    <h4 class="feed-title my-3">business consulting</h4>
-                    <p> Unlock the potential of your personal website with strategic business consulting tailored to maximize online presence and drive growth</p>
-                    <a href="#tl" class="btn-w3layouts_pvt scroll">Read more<span class="fa fa-long-arrow-right"
-                            aria-hidden="true"></span></a>
-                </div>
-                <div class="col-lg-3 col-md-6 my-lg-4 mt-md-0 mt-4 w3pvt-ab text-center position-relative">
-                    <div class="ab-border rsp-border"><span class="fa fa-arrow-circle-right" aria-hidden="true"></span></div>
-                    <div class="clip-each clip-border d-flex justify-content-center align-items-center">
-                        <img src="images/s2.png" alt="" class="img-fluid rounded-circle">
-                    </div>
-                    <h4 class="feed-title my-3">Web development</h4>
-                    <p> Unlock the power of the web with our expert web development services, tailored to bring your ideas to life with precision and innovation. </p>
-                    <a href="#tl" class="btn-w3layouts_pvt scroll">Read more<span class="fa fa-long-arrow-right"
-                            aria-hidden="true"></span></a>
-                </div>
-                <div class="col-lg-3 col-md-6 my-lg-4 mt-sm-5 mt-4 w3pvt-ab text-center position-relative">
-                    <div class="ab-border"><span class="fa fa-arrow-circle-right" aria-hidden="true"></span></div>
-                    <div class="clip-each clip-border d-flex justify-content-center align-items-center">
-                        <img src="images/s3.png" alt="" class="img-fluid rounded-circle">
-                    </div>
-                    <h4 class="feed-title my-3">Apps Development</h4>
-                    <p>Welcome to our app development platform! We're here to help you turn your ideas into fully functional, user-friendly mobile applications.</p>
-                    <a href="#tl" class="btn-w3layouts_pvt scroll">Read more<span class="fa fa-long-arrow-right"
-                            aria-hidden="true"></span></a>
-                </div>
-                <div class="col-lg-3 col-md-6 mt-lg-4 mt-sm-5 mt-4 w3pvt-ab text-center">
-                    <div class="clip-each clip-border d-flex justify-content-center align-items-center">
-                        <img src="images/s4.png" alt="" class="img-fluid rounded-circle">
-                    </div>
-                    <h4 class="feed-title my-3">great services</h4>
-                    <p> Empower your digital journey with our personalized software solutions, crafted to streamline your workflow and elevate your productivity to new heights.</p>
-                    <a href="#tl" class="btn-w3layouts_pvt scroll">Read more<span class="fa fa-long-arrow-right"
-                            aria-hidden="true"></span></a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- about -->
-    <!-- carousel for latest blolg posts -->
-    <div class="cliptop-blog-wthree" id="blogs">
-        <div class="container">
-            <div class="title-sec-w3layouts_pvt">
-                <span class="title-icon-wthree fa fa-hashtag" aria-hidden="true"></span>
-                <h4 class="w3layouts_pvt-head text-white">latest blog posts</h4>
-            </div>
-            <div class="row blog pt-5 mt-md-3">
-                <div class="col-md-12">
-                    <div id="blogCarousel" class="carousel slide" data-ride="carousel">
-
-                        <ol class="carousel-indicators">
-                            <li data-target="#blogCarousel" data-slide-to="0" class="active"></li>
-                            <li data-target="#blogCarousel" data-slide-to="1"></li>
-                        </ol>
-
-                        <!-- Carousel items -->
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <div class="d-flex team-agile-row">
-                                    <div class="col-lg-4 col-md-6 w3-slide-grid">
-                                        <h5><a href="#">How to Create a Strong Password that Actually Protects You...</a></h5>
-                                        <div class="box20">
-                                            <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*4BU2FR0QgRYjcaQH7ba_xQ.jpeg" alt="" class="img-fluid" style="height: 220px;" />
-                                            <div class="box-content">
-                                                <h3 class="title">Password Security</h3>
-                                                <span class="post text-capitalize">Aug 30, 2024</span>
-                                            </div>
-                                            <ul class="icon">
-                                                <li>
-                                                    <a href="#">
-                                                        <span class="fa fa-share"></span>
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a href="https://medium.com/@subham_behera/how-to-create-a-strong-password-that-actually-protects-you-0ff3349e788c">
-                                                        <span class="fa fa-link"></span>
-                                                    </a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-4 col-md-6 mt-md-0 mt-4  w3-slide-grid">
-                                        <h5><a href="">Factorial website using HTML, CSS an JavaScript...</a></h5>
-                                        <div class="box20">
-                                            <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*AsKBOtUp6lMxh6aND9CcoQ.png" alt="" class="img-fluid" style="height: 223px;"/>
-                                            <div class="box-content">
-                                                <h3 class="title">Factorial</h3>
-                                                <span class="post text-capitalize">Sep 1, 2024</span>
-                                            </div>
-                                            <ul class="icon">
-                                                <li>
-                                                    <a href="#">
-                                                        <span class="fa fa-share"></span>
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a href="https://medium.com/@subham_behera/factorial-in-javascript-c0fc6fb6a81d">
-                                                        <span class="fa fa-link"></span>
-                                                    </a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-4 col-md-6 mt-lg-0 mt-4 w3-slide-grid">
-                                        <h5><a href="#">BMI calculator using HTML, CSS, JavaScript. BMI is used for...</a></h5>
-                                        <div class="box20">
-                                            <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*ahqeXWDBHhLWshfuT_bN7g.png" alt="" class="img-fluid" style="height: 223px;"/>
-                                            <div class="box-content">
-                                                <h3 class="title">BMI calculator</h3>
-                                                <span class="post text-capitalize">Aug 19, 2024</span>
-                                            </div>
-                                            <ul class="icon">
-                                                <li>
-                                                    <a href="#">
-                                                        <span class="fa fa-share"></span>
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a href="https://medium.com/@subham_behera/bmi-calculator-using-html-css-and-javascript-47fb82612009">
-                                                        <span class="fa fa-link"></span>
-                                                    </a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!--.item-->
-                            <div class="carousel-item">
-                                <div class="d-flex team-agile-row">
-                                    <div class="col-lg-4 col-md-6  w3-slide-grid">
-                                        <h5><a href="#">How does you mind work and how to harness its power...</a></h5>
-                                        <div class="box20">
-                                            <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*7Du57VEaLHOnA2CWDzIomA.png" alt="" class="img-fluid" style="height: 227px;" />
-                                            <div class="box-content">
-                                                <h3 class="title">Power of meditation</h3>
-                                                <span class="post">Jun 8, 2024</span>
-                                            </div>
-                                            <ul class="icon">
-                                                <li>
-                                                    <a href="#">
-                                                        <span class="fa fa-share"></span>
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a href="https://medium.com/@subham_behera/stillness-is-strength-a-fresh-look-at-meditation-that-actually-works-fda38b6e7ab5">
-                                                        <span class="fa fa-link"></span>
-                                                    </a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-4 col-md-6 mt-md-0 mt-4  w3-slide-grid">
-                                        <h5><a href="#">How you can hack the google dino game for more score..</a></h5>
-                                        <div class="box20">
-                                            <img src="https://w7.pngwing.com/pngs/677/284/png-transparent-tyrannosaurus-google-chrome-t-rex-runner-dinosaur-dinosaur-game-angle-white.png" alt="" class="img-fluid" style="height: 227px;" />
-                                            <div class="box-content">
-                                                <h3 class="title">Google Dino Game</h3>
-                                                <span class="post">May 15, 2024</span>
-                                            </div>
-                                            <ul class="icon">
-                                                <li>
-                                                    <a href="#">
-                                                        <span class="fa fa-share"></span>
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a href="https://medium.com/@subham_behera/hack-google-chrome-dino-game-for-unlimited-score-e7ca76900929">
-                                                        <span class="fa fa-link"></span>
-                                                    </a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-4 col-md-6 mt-lg-0 mt-4  w3-slide-grid">
-                                        <h5><a href="#">In this tutorial how to write an HTML code...</a></h5>
-                                        <div class="box20">
-                                            <img src="https://static.vecteezy.com/system/resources/previews/013/313/458/non_2x/html-icon-3d-rendering-illustration-vector.jpg" alt="" class="img-fluid" style="height: 223px;"/>
-                                            <div class="box-content">
-                                                <h3 class="title">HTML</h3>
-                                                <span class="post">Mar 26, 2024</span>
-                                            </div>
-                                            <ul class="icon">
-                                                <li>
-                                                    <a href="#">
-                                                        <span class="fa fa-share"></span>
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a href="https://medium.com/@subham_behera/how-to-write-html-code-d498c008390a">
-                                                        <span class="fa fa-link"></span>
-                                                    </a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--.row-->
-                            </div>
-                            <!--.item-->
-
-                        </div>
-                        <!--.carousel-inner-->
-                    </div>
-                    <!--.Carousel-->
-
-                </div>
-            </div>
-        </div>
+<section class="over" id="mobile" role="dialog" aria-label="Contact apps on the phone">
+ <div>
+  <button class="close">Put phone down</button>
+  <div id="handset">
+   <div id="status"><time></time><span>5G ▮▮▮</span></div>
+   <div id="view">
+    <div id="pages">
+     <div class="pg"><div class="widget"><time></time><span id="date"></span></div><div id="apps"><a href="https://www.instagram.com/futuredoctor.subham/" target="_blank" rel="noopener"><i class="fa fa-instagram" style="background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)" aria-hidden="true"></i>Instagram</a><a href="https://whatsapp.com/channel/0029VaevO6Z2P59gugfww12p" target="_blank" rel="noopener"><i class="fa fa-whatsapp" style="background:#25d366" aria-hidden="true"></i>WhatsApp</a><a href="https://youtube.com/@thesubhamgeek" target="_blank" rel="noopener"><i class="fa fa-youtube-play" style="background:#f00" aria-hidden="true"></i>YouTube</a><a href="https://x.com/subham_2104" target="_blank" rel="noopener"><i class="fa fa-twitter" style="background:#1d9bf0" aria-hidden="true"></i>Twitter</a><a href="https://github.com/developer-subham" target="_blank" rel="noopener"><i class="fa fa-github" style="background:#24292f" aria-hidden="true"></i>GitHub</a><a href="https://www.linkedin.com/in/subhambehera2104/" target="_blank" rel="noopener"><i class="fa fa-linkedin" style="background:#0a66c2" aria-hidden="true"></i>LinkedIn</a><a href="https://medium.com/@subham_behera" target="_blank" rel="noopener"><i class="fa fa-medium" style="background:#000" aria-hidden="true"></i>Medium</a><a href="mailto:subhambehera2104@gmail.com"><i class="fa fa-envelope" style="background:#d93025" aria-hidden="true"></i>Gmail</a></div></div>
+     <div class="pg"><div id="mine"></div><div class="widget">Swipe right for my social apps.</div></div>
     </div>
-    <!-- //carousel -->
-    <!-- timeline -->
-    <section class="timeline-w3pvt" id="tl">
-        <div class="container">
-            <div class="row">
-                <div id="timeline">
-                    <div class="row timeline-movement timeline-movement-top">
-                        <div class="timeline-badge timeline-future-movement">
-                            <p>school</p>
-                        </div>
-                    </div>
-                    <div class="row timeline-movement">
-                        <div class="timeline-badge center-left">
+    <div id="appview" hidden><h3></h3><div id="appbody"></div></div>
+   </div>
+   <div id="dots"><i class="on"></i><i></i></div>
+   <button id="homebar" aria-label="Go to home screen"></button>
+  </div>
+ </div>
+</section>
 
-                        </div>
-                        <div class="col-lg-6  timeline-item">
-                            <div class="row">
-                                <div class="col-lg-12">
-                                    <div class="timeline-panel credits  anim animate fadeInLeft">
-                                        <div class="timeline-panel-ul clearfix">
-                                            <div class="lefting-wrap">
-                                                <ul>
-                                                    <li class="img-wraping"><a href="https://www.google.com/maps/place/Krupasindhupalli,+Odisha+761004/@19.1463958,84.5729421,148a,35y,345.6h,45.02t/data=!3m1!1e3!4m6!3m5!1s0x3a3d3f9f157f77fb:0x24e9a2997ac00df1!8m2!3d19.1523585!4d84.5870637!16s%2Fg%2F12hny_p0h?entry=ttu&g_ep=EgoyMDI0MTAwNy4xIKXMDSoASAFQAw%3D%3D">
-                                                        <img src="images/school.jpg" class="img-fluid" alt="user-image" /></a></li>
-                                                </ul>
-                                            </div>
-                                            <div class="righting-wrap">
-                                                <ul>
-                                                    <li><a href="#" class="importo">PUPS</a></li>
-                                                    <li><span class="causale" style="color:#000; font-weight: 600;">Class 6-8
-                                                        </span> </li>
-                                                    <li><span class="causale">From Krupasindupalli</span> </li>
-                                                    <li>
-                                                        <p><small class="text-muted"><span class="fa fa-clock-o"></span>
-                                                                2021-2023</small></p>
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
+<section class="over" id="papers" role="dialog" aria-label="Documents">
+ <div>
+  <button class="close">Put papers back</button>
+  <div id="ptabs"></div>
+  <article class="sheet" id="sheet"></article>
+ </div>
+</section>
 
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row timeline-movement">
-                        <div class="timeline-badge center-right">
-                        </div>
-                        <div class="offset-lg-6 col-lg-6  timeline-item">
-                            <div class="row">
-                                <div class="offset-lg-1 col-lg-12">
-                                    <div class="timeline-panel debits  anim animate  fadeInRight">
-                                        <div class="timeline-panel-ul clearfix">
-                                            <div class="lefting-wrap">
-                                                <ul>
-                                                    <li class="img-wraping"><a href="https://www.google.com/maps/place/B.P.B.P+HIGH+SCHOOL/@19.1667382,84.5697812,104m/data=!3m1!1e3!4m15!1m8!3m7!1s0x3a3d3edc325fa8e3:0x99282c678bee4a06!2sNuapentha,+Odisha+761037!3b1!8m2!3d19.1815875!4d84.5575265!16s%2Fg%2F11c3vtp78l!3m5!1s0x3a3d3fbd6c0aaab9:0x830fcd32b740caaf!8m2!3d19.1667432!4d84.5697834!16s%2Fg%2F11tg415x0c?entry=ttu&g_ep=EgoyMDI0MTAwNy4xIKXMDSoASAFQAw%3D%3D">
-                                                        <img src="images/school3.png" class="img-fluid" alt="user-image" /></a></li>
-                                                </ul>
-                                            </div>
-                                            <div class="righting-wrap">
-                                                <ul>
-                                                    <li><a href="#" class="importo">B.P.B.P</a></li>
-                                                    <li><span class="causale" style="color:#000; font-weight: 600;">Class 9-10</span> </li>
-                                                    <li><span class="causale">From Kelua, Ganjam</span> </li>
-                                                    <li>
-                                                        <p><small class="text-muted"><span class="fa fa-clock-o"></span>
-                                                            2024-2027</small></p>
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
+<script>
+// EDIT HERE: your projects
+const projects = [
+ {tab:'Periodic table', link:'https://developer-subham.github.io/Periodic-table-game/'},
+ {tab:'Wikipedia clone', link:'https://developer-subham.github.io/Wikipedia-clone/'},
+ {tab:'HTML book', link:'https://github.com/developer-subham/HTML-book/blob/main/HTML_from_zero_to_hero.pdf', pdf:'https://raw.githubusercontent.com/developer-subham/HTML-book/main/HTML_from_zero_to_hero.pdf'},
+ {tab:'Figma design', link:'https://www.figma.com/community/file/1719253565065863801'}
+];
+const M='https://medium.com/@subham_behera/';
+const blogs = [
+ ['Creating a strong password','how-to-create-a-strong-password-that-actually-protects-you-0ff3349e788c'],
+ ['Factorial in JavaScript','factorial-in-javascript-c0fc6fb6a81d'],
+ ['BMI calculator','bmi-calculator-using-html-css-and-javascript-47fb82612009'],
+ ['Meditation that works','stillness-is-strength-a-fresh-look-at-meditation-that-actually-works-fda38b6e7ab5'],
+ ['Google Dino game hack','hack-google-chrome-dino-game-for-unlimited-score-e7ca76900929'],
+ ['How to write HTML','how-to-write-html-code-d498c008390a']
+];
+const edu=(src,n,d)=>`<div class="edu"><img src="${src}" alt="${n}"><p><b>${n}</b><br>${d}</p></div>`;
+const papers = {
+ 'About me':'<img class="me" src="images/subham.png" alt="Subham Behera"><h2>Hi, I’m Subham</h2><p>I’m a NEET aspirant with a strong interest in technology, UI design and web development. While preparing for my medical journey, I build websites and applications from scratch.</p><p>I enjoy turning ideas into clean, friendly digital experiences. My goal is to combine medicine and technology to make something meaningful.</p>',
+ 'Education':'<h2>Education</h2>'+edu('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS79PsKGdz_x_JGqJNKovirRoiVYSNoOyyu0U-MHPHsrg&s=10','Odisha Adarsha Vidyalaya','Class 11–12, 2026–2028')+edu('images/school3.png','B.P.B.P High School','Class 9–10')+edu('images/school.jpg','PUPS, Krupasindhupalli','Class 6–8, 2021–2023'),
+ 'Coaching':'<h2>Coaching</h2>'+edu('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBxqHnOjWBCBOJtXrVn-YnO7pCZktYOINHOxmOFHPcgg&s=10','Mission Jeet','Preparing for NEET')+edu('images/logo.png','MentorX, Patrapur','Completed basic programming')
+};
 
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row timeline-movement">
-                        <div class="timeline-badge center-left">
-                        </div>
-                        <div class="col-lg-6  timeline-item">
-                            <div class="row">
-                                <div class="col-lg-12">
-                                    <div class="timeline-panel credits  anim animate  fadeInLeft">
-                                        <div class="timeline-panel-ul  clearfix">
-                                            <div class="lefting-wrap">
-                                                <ul>
-                                                    <li class="img-wraping"><a href="https://www.google.com/maps/place/Odisha+Adarsha+Vidyalaya/@19.1114864,84.5339517,165a,35y,-17.02h,45t/data=!3m1!1e3!4m6!3m5!1s0x3a3d3e1c933f44f3:0x6d2d9ea3a25fa5f5!8m2!3d19.1116238!4d84.5344268!16s%2Fg%2F11g02td7hm?entry=ttu&g_ep=EgoyMDI2MDgwNS4xIKXMDSoASAFQAw%3D%3D">
-                                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS79PsKGdz_x_JGqJNKovirRoiVYSNoOyyu0U-MHPHsrg&s=10" class="img-fluid" alt="user-image" />
-                                                    </a></li>
-                                                </ul>
-                                            </div>
-                                            <div class="righting-wrap">
-                                                <ul>
-                                                    <li><a href="#" class="importo">Odisha Adarsha Vidyalaya</a></li>
-                                                    <li><span class="causale" style="color:#000; font-weight: 600;">Class 11-12
-                                                        </span> </li>
-                                                    <li><span class="causale">From Badapur, Ganjam</span> </li>
-                                                    <li>
-                                                        <p><small class="text-muted"><span class="fa fa-clock-o"></span>
-                                                                2026-2028</small></p>
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
+const $=s=>document.querySelector(s);
+const laptop=$('#laptop'), browser=$('#browser'), mac=$('#mac'), docCase=$('#case'), paperBox=$('#papers'), phone=$('#phone'), mobile=$('#mobile');
+$('#keys').innerHTML='<i></i>'.repeat(65);
 
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row timeline-movement timeline-movement-top">
-                        <div class="timeline-badge timeline-future-movement">
-                            <p style="font-size: 20px;">Coaching</p>
-                        </div>
-                    </div>
-                    <div class="row timeline-movement">
-                        <div class="timeline-badge center-right">
-                        </div>
-                        <div class="offset-lg-6 col-lg-6  timeline-item">
-                            <div class="row">
-                                <div class="offset-lg-1 col-lg-11">
-                                    <div class="timeline-panel debits  anim animate  fadeInRight">
-                                        <div class="timeline-panel-ul clearfix">
-                                            <div class="lefting-wrap">
-                                                <ul>
-                                                    <li class="img-wraping"><a href="#"><img src="images/logo.png" class="img-fluid"
-                                                                alt="user-image" style="width: 300px;"/></a></li>
-                                                </ul>
-                                            </div>
-                                            <div class="righting-wrap">
-                                                <ul>
-                                                    <li><a href="#" class="importo">MentorX</a></li>
-                                                    <li><span class="causale" style="color:#000; font-weight: 600;">Computer, programming class</span> </li>
-                                                    <li><span class="causale">I'm completed basic programming at MentorX(Patrapur)</span> </li>
-                                                    <li>
-                                                        <p><small class="text-muted"><span class="fa fa-clock-o"></span>
-                                                                1/08/2023, 16:00"</small></p>
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row timeline-movement">
-                        <div class="timeline-badge center-left">
+function fit(){
+ $('#stage').style.transform=`scale(${Math.min(innerWidth/1040,(innerHeight-110)/560)})`;
+}
+addEventListener('resize',fit); fit();
 
-                        </div>
-                        <div class="col-lg-6  timeline-item">
-                            <div class="row">
-                                <div class="col-lg-12">
-                                    <div class="timeline-panel credits  anim animate  fadeInLeft">
-                                        <div class="timeline-panel-ul clearfix">
-                                            <div class="lefting-wrap">
-                                                <ul>
-                                                    <li class="img-wraping"><a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBxqHnOjWBCBOJtXrVn-YnO7pCZktYOINHOxmOFHPcgg&s=10" class="img-fluid"
-                                                                alt="user-image" style="width: 300px;" /></a></li>
-                                                </ul>
-                                            </div>
-                                            <div class="righting-wrap">
-                                                <ul>
-                                                    <li><a href="#" class="importo">Mission Jeet</a></li>
-                                                    <li><span class="causale" style="color:#000; font-weight: 600;">Neet preparation
-                                                        </span> </li>
-                                                    <li><span class="causale">I'm preparing for Neet exam at Mission Jeet </span> </li>
-                                                    <li>
-                                                        <p><small class="text-muted"><span class="fa fa-clock-o"></span>
-                                                                6/04/2026, 13:05"</small></p>
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- //timeline -->
-    <!-- portfolio -->
-    <section class="wthree-row w3-gallery cliptop-portfolio-wthree" id="portfolio">
-        <div class="container">
-            <div class="title-sec-w3layouts_pvt">
-                <span class="title-icon-wthree fa fa-hashtag" aria-hidden="true"></span>
-                <h4 class="w3layouts_pvt-head text-white">My portfolio</h4>
-            </div>
-            <ul class="demo mt-5 pt-lg-5">
-                <li>
-                    <div class="gallery-grid1">
-                        <img src="images/web.png" alt=" " class="img-fluid" style="height: 180px; width: 500px;" />
-                        <div class="p-mask">
-                            <h4>Tour</h4>
-                            <p>This is my tour portfolio.</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="gallery-grid1">
-                        <img src="images/web2.png" alt=" " class="img-fluid" />
-                        <div class="p-mask">
-                            <h4>Education</h4>
-                            <p>This is my education portfolio.</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="gallery-grid1">
-                        <img src="images/web3.png" alt=" " class="img-fluid" />
-                        <div class="p-mask">
-                            <h4>Health care</h4>
-                            <p>This is my health care portfolio.</p>
-                        </div>
-                    </div>
-                </li>
-            </ul>
-            <a href="portfolio.html"><button type="button" class="button"> See more </button></a>
-        </div> 
-        <!-- //gallery container -->
-    </section>
-    <!-- //portfolio -->
-    <!-- testimonials -->
-    <div class="testimonials" id="testi">
-        <div class="container">
-            <div class="callbacks_container">
-                <ul class="rslides" id="slider3">
-                    <li>
-                        <div class="row testi-w3pvt">
-                            <div class="col-lg-6">
-                                <div class="testi-left-grid">
-                                    <div class="testi-agile">
-                                        <p>
-                                            Thank you Subham Behera for delivering outstanding results! Your dedication and skill in crafting our personal software exceeded our expectations. We look forward to collaborating with you again in the future.
+// Shrinks the big screen back onto the laptop on the desk, so it zooms in and out of it
+function onDesk(){
+ const r=laptop.getBoundingClientRect();
+ return `translate(${r.left+r.width/2-innerWidth/2}px,${r.top-innerHeight/2}px) scale(${r.width/mac.offsetWidth})`;
+}
+let timer;
+function openLaptop(){
+ const wait=laptop.classList.contains('open')?0:1300;
+ laptop.classList.add('open');
+ clearTimeout(timer);
+ timer=setTimeout(()=>{
+  mac.style.transition='none'; mac.style.transform=onDesk(); mac.offsetWidth;
+  mac.style.transition=''; mac.style.transform='none';
+  browser.classList.add('show');
+ },wait);
+}
+function openCase(){
+ docCase.classList.add('open');
+ clearTimeout(timer);
+ timer=setTimeout(()=>paperBox.classList.add('show'),900);
+}
+function openPhone(){ clearTimeout(timer); mobile.classList.add('show'); }
+// Copies the browser, as it looks now, onto the little screen on the desk.
+// A shadow root keeps the copy's ids and styles separate from the real browser.
+function snapshot(){
+ const mini=$('#mini'), win=$('#win'), host=document.createElement('div');
+ const w=win.offsetWidth, h=win.offsetHeight;
+ host.style.cssText=`position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0;transform:scale(${mini.clientWidth/w},${mini.clientHeight/h})`;
+ const copy=win.cloneNode(true);
+ host.attachShadow({mode:'open'}).append(...[...document.querySelectorAll('style')].map(x=>x.cloneNode(true)),copy);
+ mini.replaceChildren(host);
+ const from=win.querySelectorAll('canvas');
+ copy.querySelectorAll('canvas').forEach((c,i)=>{if(from[i].width)c.getContext('2d').drawImage(from[i],0,0)});
+ copy.querySelector('#page').scrollTop=$('#page').scrollTop;
+}
+function closeAll(){
+ clearTimeout(timer);
+ if(browser.classList.contains('show')){ snapshot(); mac.style.transform=onDesk(); }
+ browser.classList.remove('show');
+ paperBox.classList.remove('show');
+ mobile.classList.remove('show');
+ docCase.classList.remove('open');
+}
 
-                                        </p>
-                                    </div>
-                                    <div class="testi-pos">
-                                         <img src="images/team3.jpg" alt="" class="img-fluid rounded-circle mb-3" style="height: 80px;"/>
-                                        <h4>Priya</h4>
-                                        <span>Web designer</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="testi-agile">
-                                    <p>
-                                         Working with Subham Behera was a game-changer for our project. Their expertise in both front-end and back-end development ensured a seamless and efficient software solution. Highly recommended!
+function makeTab(box,label,show){
+ const b=document.createElement('button');
+ b.textContent=label; b.className='tab';
+ b.onclick=()=>{
+  box.querySelectorAll('[aria-selected]').forEach(t=>t.setAttribute('aria-selected',false));
+  b.setAttribute('aria-selected',true); show();
+ };
+ b.setAttribute('aria-selected',false);
+ box.append(b); return b;
+}
+function page(url,html){
+ $('#url').textContent=url; $('#page').innerHTML=html; $('#page').scrollTop=0;
+}
+// Returns a frame address, or '' when the site can't be shown inside another page
+const embed=u=>{
+ if(u.includes('figma.com/community')) return '';
+ if(u.includes('figma.com')) return 'https://www.figma.com/embed?embed_host=share&url='+encodeURIComponent(u);
+ return u;
+};
 
-                                    </p>
-                                </div>
-                                <div class="testi-pos">
-                                  <img src="images/team1.jpg" alt="" class="img-fluid rounded-circle mb-3" style="height: 80px;" />
-                                    <h4>Benjamin</h4>
-                                    <span>Full stack developer</span>
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="row testi-w3pvt">
-                            <div class="col-lg-6">
-                                <div class="testi-agile">
-                                    <p>
-                                     Thank you Subham Behera for delivering outstanding results! Your dedication and skill in crafting our personal software exceeded our expectations. We look forward to collaborating with you again in the future.
+let pdfLib;
+const loadPdfLib=()=>pdfLib||=new Promise((ok,no)=>{
+ const base='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+ const t=document.createElement('script');
+ t.src=base+'pdf.min.js';
+ t.onload=()=>{pdfjsLib.GlobalWorkerOptions.workerSrc=base+'pdf.worker.min.js';ok()};
+ t.onerror=()=>{pdfLib=null;t.remove();no()};
+ document.head.append(t);
+});
+let pdfDoc;
+async function showPdf(url,box){
+ try{
+  await loadPdfLib();
+  pdfDoc||=await pdfjsLib.getDocument({url,isEvalSupported:false}).promise;
+  if(!box.isConnected) return;
+  const first=await pdfDoc.getPage(1), size=first.getViewport({scale:1});
+  box.innerHTML='';
+  const watch=new IntersectionObserver(es=>es.forEach(async e=>{
+   if(!e.isIntersecting) return;
+   watch.unobserve(e.target);
+   const pg=await pdfDoc.getPage(+e.target.dataset.n), v=pg.getViewport({scale:1.6});
+   e.target.width=v.width; e.target.height=v.height;
+   pg.render({canvasContext:e.target.getContext('2d'),viewport:v});
+  }),{root:$('#page'),rootMargin:'600px'});
+  for(let n=1;n<=pdfDoc.numPages;n++){
+   const c=document.createElement('canvas');
+   c.dataset.n=n; c.style.aspectRatio=size.width+'/'+size.height;
+   box.append(c); watch.observe(c);
+  }
+ }catch{
+  box.textContent='The book couldn’t load here. Use “Open in a new tab” instead.';
+ }
+}
 
-                                    </p>
-                                </div>
-                                <div class="testi-pos">
-                                    <img src="images/team3.jpg" alt="" class="img-fluid rounded-circle mb-3" style="height: 80px;"/>
-                                    <h4>Priya</h4>
-                                    <span>Web designer</span>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="testi-agile">
-                                    <p>
-                                     I'm blown away by Subham Behera's frontend development work on my website. Their ability to bring my vision to life with clean code and beautiful design elements is truly impressive. I couldn't be happier with the results! .
+projects.forEach((p,i)=>{
+ const b=makeTab($('#tabs'),p.tab,()=>{
+  const open=`<a class="go" href="${p.link}" target="_blank" rel="noopener">Open in a new tab</a>`;
+  const address=p.link.replace('https://','');
+  if(p.pdf){
+   page(address,open+'<div class="book">Loading the book…</div>');
+   showPdf(p.pdf,$('#page .book'));
+  }else if(embed(p.link)){
+   page(address,`<div class="reader">${open}<iframe src="${embed(p.link)}" title="${p.tab}" allowfullscreen></iframe></div>`);
+  }else{
+   page(address,`<h2>${p.tab}</h2><p>Figma community pages can’t be shown inside another website.</p>${open}`);
+  }
+ });
+ if(!i) b.click();
+});
 
-                                    </p>
-                                </div>
-                                <div class="testi-pos">
-                                    <img src="images/kiran.jpg" alt="" class="img-fluid rounded-circle mb-3" style="height: 80px;"/>
-                                    <h4>Kiran</h4>
-                                    <span>Font end developer</span>
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="row testi-w3pvt">
-                            <div class="col-lg-6">
-                                <div class="testi-agile">
-                                    <p>
-                                       Working with Subham Behera was a game-changer for my software project. Their expertise in backend development truly elevated the functionality and performance of my application. Highly recommended!.
-                                    </p>
-                                </div>
-                                <div class="testi-pos">
-                                    <img src="images/team2.jpg" alt="" class="img-fluid rounded-circle mb-3" style="height: 80px;"/>
-                                    <h4>william Noah</h4>
-                                    <span>Back end developer</span>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="testi-agile">
-                                    <p>
-                                       Working with Subham Behera was a game-changer for our project. Their expertise in both front-end and back-end development ensured a seamless and efficient software solution. Highly recommended!
+// Medium refuses to load inside frames, so the post text comes from your public feed (via rss2json, free)
+let feed;
+const loadFeed=()=>feed||=fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent('https://medium.com/feed/@subham_behera'))
+ .then(r=>r.json()).then(d=>{if(d.status!=='ok')throw 0;return d.items})
+ .catch(e=>{feed=null;throw e});
 
-                                    </p>
-                                </div>
-                                <div class="testi-pos">
-                                    <img src="images/team1.jpg" alt="" class="img-fluid rounded-circle mb-3" style="height: 80px;" />
-                                    <h4>Benjamin</h4>
-                                    <span>Full stack developer</span>
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <!-- //testimonials -->
-    <!-- contact -->
-    <div class="section" id="contact">
-        <div class="map-grid clipbottom-wthree">
-            <a href="https://www.google.com/maps/place/Subham+Behera/@19.1472589,84.5726311,104m/data=!3m1!1e3!4m6!3m5!1s0x3a3d3f006191c425:0x9c90e5f6c3cdff2e!8m2!3d19.1472821!4d84.573064!16s%2Fg%2F11y3yqwwhs?entry=ttu"><img src="images/location.png" style="width: 100%;"></a>
-            <div class="w3layouts-contact-pos  clipbottom-wthree">
-                <div class="w3layouts-contact-pos-grid">
-                    <div class="title-sec-w3layouts_pvt">
-                        <span class="title-icon-wthree fa fa-hashtag" aria-hidden="true"></span>
-                        <h4 class="w3layouts_pvt-head text-white">contact me</h4>
-                        <p class="title-text text-capitalize">Here you can contact me.</p>
-                    </div>
-                    <form action="mailto:subhambehera2104@gmail.com" method="GET" enctype="text/plain" class="contact-wthree">
-                        <div class="form-group d-flex">
-                            <label>
-                                <span class="fa fa-user text-white" aria-hidden="true"></span>
-                            </label>
-                            <input class="form-control" type="text" placeholder="Enter your name..." name="email"
-                                required="">
-                        </div>
-                        <div class="form-group d-flex">
-                            <label>
-                                <span class="fa fa-envelope text-white" aria-hidden="true"></span>
-                            </label>
-                            <input class="form-control" type="email" placeholder="Enter your email..." name="email"
-                                required="">
-                        </div>
-                        <div class="form-group d-flex">
-                            <label>
-                                <span class="fa fa-edit text-white"></span>
-                            </label>
-                            <input class="form-control" type="text" placeholder="Subject" name="email" required="">
-                        </div>
-                        <div class="form-group">
-                            <textarea class="form-control" rows="5" id="contact-comment" placeholder="Your message"
-                                required></textarea>
-                        </div>
-                        <div class="contact-btn">
-                            <button type="submit" class="btn btn-block text-uppercase">Submit</button>
-                        </div>
-                    </form>
+function blogList(){
+ page('subham.dev/blog','<h2>Blog posts</h2><div class="grid">'+blogs.map(([t],i)=>`<button data-i="${i}">${t}</button>`).join('')+'</div>');
+ $('#page').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>readPost(...blogs[b.dataset.i]));
+}
+async function readPost(title,slug){
+ page('medium.com/@subham_behera/'+slug,`<div class="reader"><button class="back">Back to all posts</button><p id="msg">Loading ${title}…</p></div>`);
+ const box=$('#page .reader');
+ box.querySelector('.back').onclick=blogList;
+ try{
+  const post=(await loadFeed()).find(x=>(x.link+x.guid).includes(slug.split('-').pop()));
+  if(!post) throw 0;
+  if(!box.isConnected) return;
+  const f=document.createElement('iframe');
+  f.setAttribute('sandbox','allow-popups allow-popups-to-escape-sandbox');
+  f.title=title;
+  f.srcdoc=`<base target="_blank"><style>body{max-width:680px;margin:auto;padding:12px;font:18px/1.7 Georgia,serif}img{max-width:100%;height:auto}pre{white-space:pre-wrap;background:#f3f3f3;padding:12px}</style><h1>${post.title}</h1>${post.content}`;
+  box.querySelector('#msg').replaceWith(f);
+ }catch{
+  box.querySelector('#msg').innerHTML=`This post couldn’t load here. <a href="${M+slug}" target="_blank" rel="noopener">Read it on Medium</a>`;
+ }
+}
+makeTab($('#tabs'),'Blog',blogList);
 
-                </div>
-            </div>
-        </div>
-    </div>
-    <section class="contact-details">
-        <div class="container-fluid px-0">
-            <div class="row m-0 contact-row-w3pvt py-5">
-                <div class="col-lg-4">
-                    <div class="row">
-                        <div class="col-2 d-flex justify-content-center align-items-center p-0">
-                            <span class="field-icon fa fa-phone" aria-hidden="true"></span>
-                        </div>
-                        <div class="col-10 cd-grid">
-                            <ul>
-                                <li>+91 8658159756</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 my-lg-0 my-4">
-                    <div class="row">
-                        <div class="col-2 d-flex justify-content-center align-items-center p-0">
-                            <span class="field-icon fa fa-map-marker" aria-hidden="true"></span>
-                        </div>
-                        <div class="col-10 cd-grid">
-                            <p>Krupasindupalli, Odisha, Ganjam - 761004<br>
-                                India.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="row">
-                        <div class="col-2 d-flex justify-content-center align-items-center p-0">
-                            <span class="field-icon fa fa-envelope-o fa-lg" aria-hidden="true"></span>
-                        </div>
-                        <div class="col-10 cd-grid">
-                            <ul>
-                                <li>
-                                    <a href="mailto:subhambehera2104@gmail.com">subhambehera2104@gmail.com</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- //contact -->
-    <!-- social -->
-    <section class="social_w3ls_pvt position-relative py-5">
-        <div class="container py-lg-5">
-            <ul class="py-4">
-                <li><a href="https://whatsapp.com/channel/0029VaevO6Z2P59gugfww12p"><span class="fa fa-whatsapp" aria-hidden="true"></span></a></li>
-                <li><a href="https://twitter.com/subham_2104"><span class="fa fa-twitter" aria-hidden="true"></span></a></li>
-                <li><a href="https://www.youtube.com/channel/UCIy2h3WgVDkSlx0AWnux2cQ"><span class="fa fa-youtube" aria-hidden="true"></span></a></li>
-                <li><a href="https://www.linkedin.com/in/subham-behera-7631552b9/"><span class="fa fa-linkedin"
-                            aria-hidden="true"></span></a></li>
-                <li><a href="http://github.com/subhambehera2104/"><span class="fa fa-github" aria-hidden="truet"></span></a></li>
-            </ul>
-        </div>
-    </section>
-    <!-- //social -->
-    <!-- footer -->
-    <footer>
-        <div class="container">
-            <div class="cpy-right text-center">
-                <p class="text-white">© 2024 Subham Behera. All rights reserved | Design by
-                    <a href="http://github.com/subhambehera2104/" class="text-dark font-weight-bold">Subham Behera</a>
-                </p>
-            </div>
-        </div>
-    </footer>
-    <!-- //footer -->
-    <!-- js -->
-    <script src="js/jquery-2.2.3.min.js"></script>
-    <!-- //js -->
-    <!--  menu toggle -->
-    <script src="js/menu.js"></script>
-    <!-- testimonials  Responsiveslides -->
-    <script src="js/responsiveslides.min.js"></script>
-    <script>
-        // You can also use"$(window).load(function() {"
-        $(function () {
-            // Slideshow 4
-            $("#slider3").responsiveSlides({
-                auto: true,
-                pager: true,
-                nav: false,
-                speed: 500,
-                namespace: "callbacks",
-                before: function () {
-                    $('.events').append("<li>before event fired.</li>");
-                },
-                after: function () {
-                    $('.events').append("<li>after event fired.</li>");
-                }
-            });
-        });
-    </script>
-    <!-- //testimonials  Responsiveslides -->
-    <!-- gallery -->
-    <script src="js/jquery.picEyes.js"></script>
-    <script>
-        $(function () {
-            //picturesEyes($('.demo li'));
-            $('.demo li').picEyes();
-        });
-    </script>
-    <!-- //gallery -->
-    <!-- Scrolling Nav JavaScript -->
-    <script src="js/scrolling-nav.js"></script>
-    <script src="js/timeline.js"></script>
-    <script src="js/move-top.js"></script>
-    <script src="js/easing.js"></script>
-    <script>
-        jQuery(document).ready(function ($) {
-            $(".scroll").click(function (event) {
-                event.preventDefault();
+Object.entries(papers).forEach(([name,html],i)=>{
+ const b=makeTab($('#ptabs'),name,()=>$('#sheet').innerHTML=html);
+ b.className=''; if(!i) b.click();
+});
 
-                $('html,body').animate({
-                    scrollTop: $(this.hash).offset().top
-                }, 1000);
-            });
-        });
-    </script>
-    <!-- //end-smooth-scrolling -->
-    <!-- smooth-scrolling-of-move-up -->
-    <script>
-        $(document).ready(function () {
-            /*
-            var defaults = {
-                containerID: 'toTop', // fading element id
-                containerHoverID: 'toTopHover', // fading element hover id
-                scrollSpeed: 1200,
-                easingType: 'linear' 
-            };
-            */
+laptop.onclick=openLaptop;
+docCase.onclick=openCase;
+phone.onclick=openPhone;
+[[laptop,openLaptop],[docCase,openCase],[phone,openPhone]].forEach(([el,fn])=>el.onkeydown=e=>{
+ if(e.key==='Enter'||e.key===' '){e.preventDefault();el.blur();fn()}
+});
+document.querySelectorAll('.x,.close').forEach(b=>b.onclick=closeAll);
+document.querySelectorAll('.over').forEach(o=>o.onclick=e=>{if(e.target===o)closeAll()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
 
-            $().UItoTop({
-                easingType: 'easeOutQuart'
-            });
+function shortcut(box,icon,label,fn){
+ const b=document.createElement('button');
+ b.innerHTML=`<i class="fa fa-${icon}"></i>${label}`;
+ b.onclick=fn; box.append(b);
+}
 
-        });
-// read more button for bio section
-    $(document).ready(function () {
-        $("#aboutReadMore").click(function () {
-            $("#fullAbout").slideToggle(400);
+// Phone
+const pages=$('#pages'), appview=$('#appview');
+function phoneApp(title,html){
+ appview.querySelector('h3').textContent=title;
+ $('#appbody').innerHTML=html; appview.hidden=false; $('#appbody').scrollTop=0;
+}
+shortcut($('#mine'),'picture-o','Photos',()=>phoneApp('Photos',['subham.png','school3.png','school.jpg','banner.jpg'].map(f=>`<img src="images/${f}" alt="Photo">`).join('')));
+shortcut($('#mine'),'sticky-note','Notes',()=>phoneApp('Notes',['About me','Education','Coaching'].map(k=>papers[k].replace('class="me"','')).join('<hr>')));
+shortcut($('#mine'),'rss','Blog',()=>phoneApp('Blog',blogs.map(([t,u])=>`<a href="${M+u}" target="_blank" rel="noopener">${t}</a>`).join('')));
+$('#homebar').onclick=()=>{
+ if(appview.hidden) pages.scrollTo({left:0,behavior:'smooth'});
+ appview.hidden=true;
+};
+pages.onscroll=()=>{
+ const n=Math.round(pages.scrollLeft/pages.clientWidth);
+ $('#dots').querySelectorAll('i').forEach((d,i)=>d.classList.toggle('on',i===n));
+};
 
-            if ($(this).text().trim().startsWith("Read more")) {
-                $(this).html(
-                    'Read less <span class="fa fa-long-arrow-up" aria-hidden="true"></span>'
-                );
-            } else {
-                $(this).html(
-                    'Read more <span class="fa fa-long-arrow-right" aria-hidden="true"></span>'
-                );
-            }
-        });
-    });
+// Mouse drag behaves like a finger swipe (touch screens already scroll natively)
+const hand=$('#handset');
+let dragged=false;
+hand.ondragstart=e=>e.preventDefault();
+hand.onpointerdown=e=>{
+ dragged=false;
+ if(e.pointerType!=='mouse'||e.button) return;
+ const up=e.target.closest('.pg,#appbody'), side=e.target.closest('#pages');
+ const x=e.clientX, y=e.clientY, left=pages.scrollLeft, top=up?up.scrollTop:0;
+ const move=m=>{
+  const dx=m.clientX-x, dy=m.clientY-y;
+  if(Math.hypot(dx,dy)<6&&!dragged) return;
+  dragged=true; pages.style.scrollSnapType='none';
+  if(side&&Math.abs(dx)>Math.abs(dy)) pages.scrollLeft=left-dx;
+  else if(up) up.scrollTop=top-dy;
+ };
+ const end=()=>{
+  removeEventListener('pointermove',move); removeEventListener('pointerup',end);
+  const moved=pages.scrollLeft-left, w=pages.clientWidth;
+  const n=Math.abs(moved)>50?Math.round(left/w)+Math.sign(moved):Math.round(left/w);
+  if(dragged&&side) pages.scrollTo({left:n*w,behavior:'smooth'});
+  setTimeout(()=>pages.style.scrollSnapType='',400);
+ };
+ addEventListener('pointermove',move); addEventListener('pointerup',end);
+};
+hand.addEventListener('click',e=>{if(dragged){e.preventDefault();e.stopPropagation();dragged=false}},true);
 
-    </script>
-    <script src="js/SmoothScroll.min.js"></script>
-    <!-- //smooth-scrolling-of-move-up -->
-    <!-- Bootstrap core JavaScript
-================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="js/bootstrap.min.js"></script>
+function tick(){
+ const now=new Date();
+ document.querySelectorAll('time').forEach(t=>t.textContent=now.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}));
+ $('#date').textContent=now.toLocaleDateString([],{weekday:'long',day:'numeric',month:'long'});
+}
+tick(); setInterval(tick,10000);
+</script>
 </body>
-
 </html>
